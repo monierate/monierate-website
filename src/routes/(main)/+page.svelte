@@ -134,6 +134,7 @@
 		enableCategories={ENABLE_CATEGORIES_FOR.includes(quote)}
 		quoteCurrency={quote}
 		bases={data.quote_bases ?? []}
+		links={data.neighbourPairs ?? []}
 	/>
 </div>
 

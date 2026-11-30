@@ -28,6 +28,14 @@ export function isUsableQuote(
 	return Date.now() - updated <= maxAgeDays * 24 * 60 * 60 * 1000;
 }
 
+/** Every currency code has at least this many letters. */
+const MIN_QUOTE_LENGTH = 3;
+
+/**
+ * Split a pair code into its two currencies. A four-letter base is tried first,
+ * but only when it leaves a whole currency code for the quote: `usdtzs` is
+ * USD/TZS, not USDT/ZS, while `usdttzs` is USDT/TZS.
+ */
 export function parsePairCode(code: string): { base: string; quote: string } {
 	const lower = code.toLowerCase();
 	if (lower.includes('-')) {
@@ -36,7 +44,7 @@ export function parsePairCode(code: string): { base: string; quote: string } {
 	}
 	for (const len of [4, 3]) {
 		const candidate = lower.slice(0, len);
-		if (KNOWN_BASES.includes(candidate)) {
+		if (KNOWN_BASES.includes(candidate) && lower.length - len >= MIN_QUOTE_LENGTH) {
 			return { base: candidate, quote: lower.slice(len) };
 		}
 	}

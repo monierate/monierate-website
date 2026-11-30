@@ -12,7 +12,7 @@ export const DEFAULT_BASE = 'USDT';
 // whose country (Cloudflare's cf-ipcountry) uses one of these sees it by default;
 // everyone else gets NGN. Adding a currency here is all it takes to serve a new
 // country, provided the currency-api has <base><quote> pairs for it.
-export const AVAILABLE_QUOTE_CURRENCIES = ['NGN', 'KES', 'GHS', 'ZAR', 'EUR'] as const;
+export const AVAILABLE_QUOTE_CURRENCIES = ['NGN', 'KES', 'TZS', 'GHS', 'ZAR', 'EUR'] as const;
 
 // The country each quote currency belongs to, as used in /{country}/ussd-codes
 // and /{country}/swift-codes. EUR has no single country (and no code pages),
@@ -20,19 +20,29 @@ export const AVAILABLE_QUOTE_CURRENCIES = ['NGN', 'KES', 'GHS', 'ZAR', 'EUR'] as
 export const QUOTE_HOME_COUNTRY: Record<string, string> = {
 	NGN: 'ng',
 	KES: 'ke',
+	TZS: 'tz',
 	GHS: 'gh',
 	ZAR: 'za'
 };
 
 // KES, GHS and ZAR only have USDT liquidity; NGN supports all bases. EUR is
 // USDT only too: the euro view is USDT/EUR from exchange spot books, and USD/EUR
-// is not the same market there (USDT trades a little under the dollar).
+// is not the same market there (USDT trades a little under the dollar). TZS has
+// both: SenjaroPay and the remittance apps quote the dollar itself.
 export const QUOTE_SUPPORTED_BASES: Record<string, string[]> = {
 	NGN: ['USDT', 'USD', 'USDC', 'BTC'],
 	KES: ['USDT'],
+	TZS: ['USDT', 'USD'],
 	GHS: ['USDT'],
 	ZAR: ['USDT'],
 	EUR: ['USDT'],
+};
+
+// Pairs a market's homepage links to although they are quoted in a neighbour's
+// currency, which its base tabs can't reach: KES/TZS is how the shillings are
+// quoted against each other in Kenya as well as Tanzania.
+export const NEIGHBOUR_PAIRS: Record<string, { base: string; quote: string }[]> = {
+	KES: [{ base: 'KES', quote: 'TZS' }]
 };
 
 // The default base for a given quote — the first base in that quote's supported

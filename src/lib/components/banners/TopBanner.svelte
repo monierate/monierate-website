@@ -85,6 +85,19 @@
 			}
 		},
 		{
+			link: 'https://defosit.com/?utm_source=monierate&utm_medium=banner&utm_campaign=defosit_launch',
+			brand: 'Defosit',
+			text: 'Direct to bank crypto deposits, paid into your own bank account',
+			shortText: 'Crypto deposits direct to your bank',
+			cta: 'Start now',
+			gradient: {
+				base: '#111111',
+				from: '#050505',
+				via: '#1C1C1C',
+				to: '#4A4A4A'
+			}
+		},
+		{
 			link: 'https://usedivest.onelink.me/iccy/tdrrdxc0?ref=monierate&utm_source=monierate&utm_medium=referral',
 			brand: 'Divest',
 			text: 'Get competitive crypto exchange rates',
@@ -99,7 +112,7 @@
 		},
 		{
 			link: '/exchanges/senjaro',
-			brand: 'Senjaro',
+			brand: 'SenjaroPay',
 			text: 'is now on Monierate',
 			shortText: 'Now on Monierate',
 			cta: 'View profile',

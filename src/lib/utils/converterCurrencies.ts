@@ -33,6 +33,7 @@ const PINNED = [
 	'CAD',
 	'GHS',
 	'KES',
+	'TZS',
 	'ZAR',
 	'USDT',
 	'USDC',

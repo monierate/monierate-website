@@ -42,6 +42,7 @@ export const MARKET_GROUPS: MarketGroup[] = [
 	{ key: 'NGN', label: 'Nigerian Naira', quotes: ['NGN'] },
 	{ key: 'ZAR', label: 'South African Rand', quotes: ['ZAR'] },
 	{ key: 'KES', label: 'Kenyan Shilling', quotes: ['KES'] },
+	{ key: 'TZS', label: 'Tanzanian Shilling', quotes: ['TZS'] },
 	{ key: 'GHS', label: 'Ghanaian Cedi', quotes: ['GHS'] },
 	{ key: 'CFA', label: 'CFA Franc', quotes: ['XAF', 'XOF'] },
 	{ key: 'OTHER', label: 'Stablecoins & other', quotes: [] }

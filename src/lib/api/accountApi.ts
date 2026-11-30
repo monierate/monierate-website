@@ -5,10 +5,14 @@ import type { ApiResponse } from './types';
  * Server-only client for the account API's rate endpoints.
  *
  * Separate from {@link ./userAccountApi.ts} because that one speaks for a signed-in
- * visitor (`user_token`) while this speaks for the site itself: `/rates/latest` sits
- * behind `apiMiddleware`, so it wants an API key, and the key must never reach the
- * browser. Everything here is reached through `/api/rates/*`, never imported into a
- * component.
+ * visitor (`user_token`) while this speaks for the site itself. It uses the account
+ * API's `/site` routes, opened by the site's own key (ACCOUNT_SITE_KEY, the same
+ * value as SITE_KEY there). Those calls are free and never counted as usage. Don't
+ * go back to a customer API key here: it bills someone's account and mixes the
+ * site's traffic in with customers'.
+ *
+ * The key must never reach the browser. Everything here is reached through
+ * `/api/rates/*`, never imported into a component.
  */
 
 const API_ACCOUNT_URL = env.API_ACCOUNT_URL ?? 'https://monierate-account-api.onrender.com/core';
@@ -16,7 +20,7 @@ const API_ACCOUNT_URL = env.API_ACCOUNT_URL ?? 'https://monierate-account-api.on
 const DEFAULT_TIMEOUT = 8_000;
 
 /** Whether the site has been given a key at all. Callers degrade rather than throw. */
-export const hasAccountApiKey = (): boolean => Boolean(env.ACCOUNT_API_KEY);
+export const hasSiteKey = (): boolean => Boolean(env.ACCOUNT_SITE_KEY);
 
 export interface AccountApiOptions {
 	params?: Record<string, string | number | undefined>;
@@ -38,13 +42,13 @@ export async function accountApiRequest<T = unknown>(
 ): Promise<ApiResponse<T>> {
 	const { params, timeoutMs = DEFAULT_TIMEOUT } = options;
 
-	const apiKey = env.ACCOUNT_API_KEY;
+	const siteKey = env.ACCOUNT_SITE_KEY;
 
-	if (!apiKey) {
-		return { success: false, status: 0, error: 'ACCOUNT_API_KEY is not set' };
+	if (!siteKey) {
+		return { success: false, status: 0, error: 'ACCOUNT_SITE_KEY is not set' };
 	}
 
-	let url = `${API_ACCOUNT_URL}${endpoint}`;
+	let url = `${API_ACCOUNT_URL}/site${endpoint}`;
 
 	if (params && Object.keys(params).length > 0) {
 		const search = new URLSearchParams();
@@ -65,7 +69,7 @@ export async function accountApiRequest<T = unknown>(
 				Accept: 'application/json',
 				// Sent as a header, never in the query string, so the key cannot end up
 				// in an access log or a Referer.
-				api_key: apiKey
+				'x-site-key': siteKey
 			}
 		});
 

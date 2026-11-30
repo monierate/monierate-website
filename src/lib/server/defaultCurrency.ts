@@ -23,7 +23,6 @@ const FALLBACK = 'NGN';
 const REGIONAL_CURRENCY: Record<string, readonly string[]> = {
 	KES: [
 		'UG', // Uganda
-		'TZ', // Tanzania
 		'RW', // Rwanda
 		'BI', // Burundi
 		'SS', // South Sudan

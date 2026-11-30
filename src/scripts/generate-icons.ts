@@ -33,7 +33,7 @@ const PAIR_DIR = join(root, 'static', 'icons', 'pair');
 const force = process.argv.includes('--force');
 
 /** Single-currency icons written to static/icons/currencies. */
-const CURRENCIES = ['eth', 'aed', 'cny', 'xaf', 'xof', 'aud', 'jpy'];
+const CURRENCIES = ['eth', 'aed', 'cny', 'xaf', 'xof', 'aud', 'jpy', 'tzs'];
 const CURRENCY_SIZE = 256;
 
 /** [base, quote] pairs written to static/icons/pair as {base}{quote}.png. */
@@ -45,6 +45,7 @@ const PAIRS: [string, string][] = [
 	['eur', 'zar'], ['gbp', 'zar'], ['usdc', 'zar'], ['btc', 'zar'], ['eth', 'zar'],
 	// Shilling
 	['eur', 'kes'], ['gbp', 'kes'], ['usdc', 'kes'], ['btc', 'kes'], ['eth', 'kes'],
+	['usd', 'tzs'], ['usdt', 'tzs'], ['kes', 'tzs'],
 	// Cedi
 	['eur', 'ghs'], ['gbp', 'ghs'], ['usdc', 'ghs'],
 	// CFA franc
