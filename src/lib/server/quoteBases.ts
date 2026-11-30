@@ -1,5 +1,5 @@
-// Tab order for the homepage's base tabs outside NGN.
-const BASE_TAB_ORDER = ['USDT', 'USD', 'USDC', 'BTC', 'ETH', 'EUR', 'GBP', 'CAD'];
+// Tab order for the homepage's base tabs outside NGN. KES is for KES/TZS.
+const BASE_TAB_ORDER = ['USDT', 'USD', 'USDC', 'BTC', 'ETH', 'EUR', 'GBP', 'CAD', 'KES'];
 
 /**
  * The bases that have a pair with providers for `quote`, in tab order. ZAR, KES

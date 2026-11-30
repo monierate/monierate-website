@@ -118,7 +118,7 @@ export function resolveConversion(snapshot: RateSnapshot, to: string): ResolvedR
  * Not a different rate — the parallel market is *built* from `pair.price.current`
  * upstream, so this is the same number reached without going through the account
  * API. Which makes it the right fallback for the two cases where that call comes
- * back empty: no `ACCOUNT_API_KEY` configured yet, or the rates service having a
+ * back empty: no `ACCOUNT_SITE_KEY` configured yet, or the rates service having a
  * bad minute. Either way the corridors we care most about keep answering, and the
  * label stays honest because the provenance really is the parallel market.
  *

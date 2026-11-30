@@ -99,7 +99,7 @@
 		},
 		{
 			link: '/exchanges/senjaro',
-			brand: 'Senjaro',
+			brand: 'SenjaroPay',
 			text: 'is now on Monierate',
 			shortText: 'Now on Monierate',
 			cta: 'View profile',

@@ -5,12 +5,13 @@ describe('currencyForCountry', () => {
 	it('uses the country’s own currency when we carry it', () => {
 		expect(currencyForCountry('NG')).toBe('NGN');
 		expect(currencyForCountry('KE')).toBe('KES');
+		expect(currencyForCountry('TZ')).toBe('TZS');
 		expect(currencyForCountry('GH')).toBe('GHS');
 		expect(currencyForCountry('ZA')).toBe('ZAR');
 	});
 
 	it('uses KES across East Africa', () => {
-		for (const country of ['UG', 'TZ', 'RW', 'BI', 'SS', 'SO', 'ET', 'DJ', 'ER']) {
+		for (const country of ['UG', 'RW', 'BI', 'SS', 'SO', 'ET', 'DJ', 'ER']) {
 			expect(currencyForCountry(country)).toBe('KES');
 		}
 	});
