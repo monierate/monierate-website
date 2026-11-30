@@ -24,7 +24,8 @@ interface ChangerRate {
 
 const EXCLUDED = new Set(['market', 'binance', 'paypal']);
 const NEWEST = [
-	'senjaro',
+	'senjaropay',
+	'senjaro', // its code until the rename
 	'divest',
 	'numofx',
 	'quickchain',
