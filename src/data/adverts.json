@@ -103,22 +103,12 @@
 		{
 			"name": "",
 			"url": "https://defosit.com/?utm_source=monierate&utm_medium=banner&utm_campaign=defosit_launch",
-			"image": "/media/banners/defosit-landscape.avif",
-			"formats": ["avif", "jpg"],
-			"label": "Defosit",
-			"mobileWidth": "100%",
-			"width": "800px",
-			"height": "114px",
-			"mobileHeight": "77px",
-			"mobile_only": false,
-			"disabled": false,
-			"_v": 1
-		},
-		{
-			"name": "",
-			"url": "https://defosit.com/?utm_source=monierate&utm_medium=banner&utm_campaign=defosit_launch",
 			"image": "/media/banners/defosit-landscape-animated.avif",
-			"formats": ["avif", "gif"],
+			"variants": ["/media/banners/defosit-landscape-animated.avif", "/media/banners/defosit-landscape.avif"],
+			"formats": ["avif", "jpg"],
+			"variantFormats": {
+				"/media/banners/defosit-landscape-animated.avif": ["avif", "gif"]
+			},
 			"label": "Defosit",
 			"mobileWidth": "100%",
 			"width": "800px",
@@ -206,22 +196,12 @@
 		{
 			"name": "",
 			"url": "https://defosit.com/?utm_source=monierate&utm_medium=banner&utm_campaign=defosit_launch",
-			"image": "/media/banners/defosit-landscape.avif",
-			"formats": ["avif", "jpg"],
-			"label": "Defosit",
-			"mobileWidth": "100%",
-			"width": "800px",
-			"height": "114px",
-			"mobileHeight": "77px",
-			"mobile_only": false,
-			"disabled": false,
-			"_v": 1
-		},
-		{
-			"name": "",
-			"url": "https://defosit.com/?utm_source=monierate&utm_medium=banner&utm_campaign=defosit_launch",
 			"image": "/media/banners/defosit-landscape-animated.avif",
-			"formats": ["avif", "gif"],
+			"variants": ["/media/banners/defosit-landscape-animated.avif", "/media/banners/defosit-landscape.avif"],
+			"formats": ["avif", "jpg"],
+			"variantFormats": {
+				"/media/banners/defosit-landscape-animated.avif": ["avif", "gif"]
+			},
 			"label": "Defosit",
 			"mobileWidth": "100%",
 			"width": "800px",
@@ -305,20 +285,12 @@
 		{
 			"name": "",
 			"url": "https://defosit.com/?utm_source=monierate&utm_medium=banner&utm_campaign=defosit_launch",
-			"image": "/media/banners/defosit-portrait.avif",
-			"formats": ["avif", "jpg"],
-			"label": "Defosit",
-			"mobile_only": true,
-			"disabled": false,
-			"width": "350px",
-			"height": "438px",
-			"_v": 1
-		},
-		{
-			"name": "",
-			"url": "https://defosit.com/?utm_source=monierate&utm_medium=banner&utm_campaign=defosit_launch",
 			"image": "/media/banners/defosit-portrait-animated.avif",
-			"formats": ["avif", "gif"],
+			"variants": ["/media/banners/defosit-portrait-animated.avif", "/media/banners/defosit-portrait.avif"],
+			"formats": ["avif", "jpg"],
+			"variantFormats": {
+				"/media/banners/defosit-portrait-animated.avif": ["avif", "gif"]
+			},
 			"label": "Defosit",
 			"mobile_only": true,
 			"disabled": false,
