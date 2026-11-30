@@ -62,12 +62,12 @@
 			"disabled": true
 		},
 		{
-			"url": "https://usedivest.onelink.me/iccy/tdrrdxc0?ref=monierate&utm_source=monierate&utm_medium=referral",
-			"image": "/media/banners/divest-landscape-blog-1.avif",
-			"variants": ["/media/banners/divest-landscape-blog-1.avif", "/media/banners/divest-landscape-blog-2.avif", "/media/banners/divest-landscape-blog-3.avif"],
-			"label": "Divest",
-			"width": "400px",
-			"height": "78px",
+			"url": "https://defosit.com/?utm_source=monierate&utm_medium=banner&utm_campaign=defosit_launch",
+			"image": "/media/banners/defosit-portrait-animated.avif",
+			"variants": ["/media/banners/defosit-portrait-animated.avif", "/media/banners/defosit-portrait.avif"],
+			"label": "Defosit",
+			"width": "350px",
+			"height": "auto",
 			"disabled": false
 		}
 	],
@@ -102,11 +102,14 @@
 		},
 		{
 			"name": "",
-			"url": "https://usedivest.onelink.me/iccy/tdrrdxc0?ref=monierate&utm_source=monierate&utm_medium=referral",
-			"image": "/media/banners/divest-landscape-1.avif",
-			"variants": ["/media/banners/divest-landscape-1.avif", "/media/banners/divest-landscape-2.avif", "/media/banners/divest-landscape-3.avif"],
+			"url": "https://defosit.com/?utm_source=monierate&utm_medium=banner&utm_campaign=defosit_launch",
+			"image": "/media/banners/defosit-landscape-animated.avif",
+			"variants": ["/media/banners/defosit-landscape-animated.avif", "/media/banners/defosit-landscape.avif"],
 			"formats": ["avif", "jpg"],
-			"label": "Divest",
+			"variantFormats": {
+				"/media/banners/defosit-landscape-animated.avif": ["avif", "gif"]
+			},
+			"label": "Defosit",
 			"mobileWidth": "100%",
 			"width": "800px",
 			"height": "114px",
@@ -192,11 +195,14 @@
 		},
 		{
 			"name": "",
-			"url": "https://usedivest.onelink.me/iccy/tdrrdxc0?ref=monierate&utm_source=monierate&utm_medium=referral",
-			"image": "/media/banners/divest-landscape-1.avif",
-			"variants": ["/media/banners/divest-landscape-1.avif", "/media/banners/divest-landscape-2.avif", "/media/banners/divest-landscape-3.avif"],
+			"url": "https://defosit.com/?utm_source=monierate&utm_medium=banner&utm_campaign=defosit_launch",
+			"image": "/media/banners/defosit-landscape-animated.avif",
+			"variants": ["/media/banners/defosit-landscape-animated.avif", "/media/banners/defosit-landscape.avif"],
 			"formats": ["avif", "jpg"],
-			"label": "Divest",
+			"variantFormats": {
+				"/media/banners/defosit-landscape-animated.avif": ["avif", "gif"]
+			},
+			"label": "Defosit",
 			"mobileWidth": "100%",
 			"width": "800px",
 			"height": "114px",
@@ -278,11 +284,14 @@
 		},
 		{
 			"name": "",
-			"url": "https://usedivest.onelink.me/iccy/tdrrdxc0?ref=monierate&utm_source=monierate&utm_medium=referral",
-			"image": "/media/banners/divest-1.avif",
-			"variants": ["/media/banners/divest-1.avif", "/media/banners/divest-2.avif", "/media/banners/divest-3.avif"],
+			"url": "https://defosit.com/?utm_source=monierate&utm_medium=banner&utm_campaign=defosit_launch",
+			"image": "/media/banners/defosit-portrait-animated.avif",
+			"variants": ["/media/banners/defosit-portrait-animated.avif", "/media/banners/defosit-portrait.avif"],
 			"formats": ["avif", "jpg"],
-			"label": "Divest",
+			"variantFormats": {
+				"/media/banners/defosit-portrait-animated.avif": ["avif", "gif"]
+			},
+			"label": "Defosit",
 			"mobile_only": true,
 			"disabled": false,
 			"width": "350px",
