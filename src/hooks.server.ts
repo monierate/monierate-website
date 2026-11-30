@@ -1,5 +1,6 @@
-import type { Handle, HandleServerError } from '@sveltejs/kit';
+import { redirect, type Handle, type HandleServerError } from '@sveltejs/kit';
 import { timezone } from '$lib/functions';
+import { renamedProviderPath } from '$lib/server/renamedProviders';
 import { API_THEME_COOKIE, parseApiTheme, themeClass } from '$lib/utils/apiTheme';
 
 const securityHeaders = {
@@ -20,6 +21,9 @@ const removeHeaders = ['Public-Key-Pins', 'X-Powered-By', 'X-AspNet-Version'];
 const API_THEME_PATHS = ['/api-pricing'];
 
 export const handle: Handle = async ({ event, resolve }) => {
+	const moved = renamedProviderPath(event.url.pathname);
+	if (moved) throw redirect(301, `${moved}${event.url.search}`);
+
 	// Cloudflare country (ISO-2)
 	event.locals.ucountry = event.request.headers.get('cf-ipcountry') ?? '';
 
