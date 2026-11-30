@@ -98,16 +98,20 @@
 
 	// Adverts with several creatives list them in `variants`; a random one is
 	// shown each time the banner changes. Picked on the client only, so SSR and
-	// hydration agree on the first image.
+	// hydration agree on the first image. A variant whose fallback differs from
+	// the advert's `formats` (an animated avif falling back to gif, say) lists
+	// its own in `variantFormats`, keyed by the variant's path.
 	let mounted = false;
 	onMount(() => (mounted = true));
-	$: ad = banners[current] && {
-		...banners[current],
-		image:
-			mounted && banners[current].variants?.length
-				? banners[current].variants[Math.floor(Math.random() * banners[current].variants.length)]
-				: banners[current].image
-	};
+	$: ad = banners[current] && withVariant(banners[current], mounted);
+
+	function withVariant(banner: any, pickVariant: boolean) {
+		const image =
+			pickVariant && banner.variants?.length
+				? banner.variants[Math.floor(Math.random() * banner.variants.length)]
+				: banner.image;
+		return { ...banner, image, formats: banner.variantFormats?.[image] ?? banner.formats };
+	}
 
 	const getExtension = (url: string) => url.split('.').pop() ?? 'png';
 	const replaceExt = (url: string, ext: string) => url.replace(/\.\w+$/, `.${ext}`);
