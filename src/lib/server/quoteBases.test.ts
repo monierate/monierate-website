@@ -9,6 +9,11 @@ describe('quoteBases', () => {
 		expect(quoteBases(pairs, 'ZAR')).toEqual(['USDT', 'USD', 'USDC', 'EUR', 'GBP']);
 	});
 
+	it('tells USD/TZS from USDT/TZS, and lists KES/TZS', () => {
+		expect(quoteBases([pair('usdtzs')], 'TZS')).toEqual(['USD']);
+		expect(quoteBases([pair('kestzs'), pair('usdtzs'), pair('usdttzs')], 'TZS')).toEqual(['USDT', 'USD', 'KES']);
+	});
+
 	it('skips pairs without providers and other quotes', () => {
 		expect(quoteBases([pair('usdtkes'), pair('btckes', 0), pair('btcngn')], 'KES')).toEqual(['USDT']);
 	});

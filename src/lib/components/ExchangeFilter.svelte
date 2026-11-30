@@ -14,6 +14,8 @@
 	export let quoteCurrency: string = 'NGN';
 	// Bases with a pair for this quote (layout data); outside NGN the tabs are these.
 	export let bases: string[] = [];
+	// Pairs quoted in a neighbour's currency, shown as tabs that open their page.
+	export let links: { label: string; href: string }[] = [];
 
 	let currencies = ['USD', 'USDT', 'BTC', 'EUR', 'GBP', 'CAD', 'GHS', 'KES', 'ZAR', 'USDC'];
 
@@ -167,6 +169,14 @@
 					>
 						{currency}
 					</button>
+				{/each}
+				{#each links as link (link.href)}
+					<a
+						href={link.href}
+						class="font-head px-3.5 py-1.5 rounded-full text-sm whitespace-nowrap transition-colors text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+					>
+						{link.label}
+					</a>
 				{/each}
 			</div>
 		</div>

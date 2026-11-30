@@ -54,6 +54,13 @@ export const MARKET_CONTENT: Record<string, MarketContent> = {
 		title: exchangeRateTitle,
 		...regional('Kenyan shilling', 'KES', 'Kenya')
 	},
+	TZS: {
+		currency: 'Tanzanian shillings',
+		country: 'Tanzania',
+		payout: 'mobile money or bank transfer',
+		title: exchangeRateTitle,
+		...regional('Tanzanian shilling', 'TZS', 'Tanzania')
+	},
 	GHS: {
 		currency: 'Ghanaian cedis',
 		country: 'Ghana',
