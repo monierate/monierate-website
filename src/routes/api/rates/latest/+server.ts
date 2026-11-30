@@ -1,16 +1,16 @@
 import { json } from '@sveltejs/kit';
-import { getLatestRates, hasAccountApiKey, type RateMarket } from '$lib/api/accountApi';
+import { getLatestRates, hasSiteKey, type RateMarket } from '$lib/api/accountApi';
 
 const MARKETS: RateMarket[] = ['parallel', 'mid', 'official'];
 
 /**
  * Proxy for the account API's `/rates/latest`.
  *
- * Exists for two reasons. The key: `ACCOUNT_API_KEY` stays on the server, so the
- * browser asks this route and never sees it. The bill: the upstream endpoint is
- * metered per call, and a rate map is identical for every visitor asking for the
- * same base, so it is cached at the edge — one upstream call serves a minute of
- * traffic instead of one per pageview.
+ * Exists for two reasons. The key: `ACCOUNT_SITE_KEY` stays on the server, so the
+ * browser asks this route and never sees it. The load: a rate map is identical for
+ * every visitor asking for the same base, so it is cached at the edge — one upstream
+ * call serves a minute of traffic instead of one per pageview. (Upstream, these
+ * calls are free and not counted as anyone's usage.)
  *
  * A base the market does not carry answers 204, not 500. That is the ordinary
  * case for `market=parallel`, which only holds the corridors the pairs feed
@@ -28,15 +28,15 @@ export async function GET({ url, setHeaders }) {
 		return json({ message: `market must be one of ${MARKETS.join(', ')}` }, { status: 400 });
 	}
 
-	if (!hasAccountApiKey()) {
+	if (!hasSiteKey()) {
 		return json({ message: 'Rates are not configured' }, { status: 503 });
 	}
 
 	const rates = await getLatestRates(base, market);
 
 	// Cached either way: a base with no rate on this market is just as stable an
-	// answer as one with a rate, and re-asking upstream every time would bill for
-	// the privilege of being told "no" again.
+	// answer as one with a rate, so there is no point re-asking upstream every time
+	// only to be told "no" again.
 	setHeaders({ 'Cache-Control': 'public, max-age=0, s-maxage=60' });
 
 	if (!rates) return new Response(null, { status: 204 });
