@@ -87,9 +87,9 @@
 		{
 			link: 'https://defosit.com/?utm_source=monierate&utm_medium=banner&utm_campaign=defosit_launch',
 			brand: 'Defosit',
-			text: 'Direct to bank crypto deposits, paid into your own bank account',
-			shortText: 'Crypto deposits direct to your bank',
-			cta: 'Start now',
+			text: 'is now on Monierate',
+			shortText: 'Now on Monierate',
+			cta: 'Learn more',
 			gradient: {
 				base: '#111111',
 				from: '#050505',
