@@ -38,7 +38,6 @@ const NEWEST = [
 	'gate',
 	'karsa',
 	'mavapay',
-	'nsave',
 	'cardtonic'
 ];
 
