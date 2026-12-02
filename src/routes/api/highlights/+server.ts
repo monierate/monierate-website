@@ -27,9 +27,6 @@ const NEWEST = [
 	'defosit',
 	'senjaropay',
 	'senjaro', // its code until the rename
-	'divest',
-	'numofx',
-	'quickchain',
 	'hyperfx',
 	'textile',
 	'doux',
