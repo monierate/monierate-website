@@ -34,7 +34,7 @@ The useful comparison is between situations, not just scorelines. Examine how Ma
 
 Morocco finished third in 2021, 2022 and 2024\. This year it qualified by beating Libya 11–3 on aggregate, with a 4–2 away win followed by 7–1 at home. The next hurdle is turning that scoring form into a place in the final.
 
-Morocco scored eleven times against Libya across the qualifying tie, though a knockout-stage defence will allow a very different number and quality of chances. Anyone weighing up a [RolsBet team-total price](https://rolsbet-et.com/en) for their opening fixtures has to separate qualifying dominance from tournament pressure. An open game with both teams attacking offers a different test from one against a side defending a lead.
+Morocco scored eleven times against Libya across the qualifying tie, though a knockout-stage defence will allow a very different number and quality of chances. Anyone weighing up a [RolsBet](https://rolsbet-et.com/en) for their opening fixtures has to separate qualifying dominance from tournament pressure. An open game with both teams attacking offers a different test from one against a side defending a lead.
 
 ## 4\. Mozambique returns to the scene of its breakthrough
 
