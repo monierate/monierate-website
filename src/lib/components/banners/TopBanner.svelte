@@ -62,7 +62,6 @@
 	const allHeadlines: Headline[] = [
 		{
 			...selected_partner_top,
-			disabled: true,
 			gradient: {
 				base: '#0A2A4D',
 				from: '#041E38',
@@ -76,7 +75,6 @@
 			text: 'Move Naira and USDT at scale for your business',
 			shortText: 'FX at scale for businesses',
 			cta: 'Get started',
-			disabled: true,
 			gradient: {
 				base: '#0A2A4D',
 				from: '#041E38',
