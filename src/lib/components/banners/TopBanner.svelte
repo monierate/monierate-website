@@ -84,7 +84,7 @@
 		},
 		{
 			link: 'https://defosit.com/?utm_source=monierate&utm_medium=banner&utm_campaign=defosit_launch',
-			brand: 'DEFOSIT.COM',
+			brand: 'Defosit.com',
 			text: 'is now on Monierate',
 			shortText: 'Now on Monierate',
 			cta: 'Learn more',

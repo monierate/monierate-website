@@ -37,7 +37,7 @@
 			"variantFormats": {
 				"/media/banners/defosit-landscape-animated.avif": ["avif", "gif"]
 			},
-			"label": "DEFOSIT.COM",
+			"label": "Defosit.com",
 			"mobileWidth": "100%",
 			"width": "800px",
 			"height": "114px",
@@ -70,7 +70,7 @@
 			"url": "https://defosit.com/?utm_source=monierate&utm_medium=banner&utm_campaign=defosit_launch",
 			"image": "/media/banners/defosit-portrait-animated.avif",
 			"variants": ["/media/banners/defosit-portrait-animated.avif", "/media/banners/defosit-portrait.avif"],
-			"label": "DEFOSIT.COM",
+			"label": "Defosit.com",
 			"width": "350px",
 			"height": "auto",
 			"disabled": false
@@ -114,7 +114,7 @@
 			"variantFormats": {
 				"/media/banners/defosit-landscape-animated.avif": ["avif", "gif"]
 			},
-			"label": "DEFOSIT.COM",
+			"label": "Defosit.com",
 			"mobileWidth": "100%",
 			"width": "800px",
 			"height": "114px",
@@ -162,7 +162,7 @@
 			"variantFormats": {
 				"/media/banners/defosit-landscape-animated.avif": ["avif", "gif"]
 			},
-			"label": "DEFOSIT.COM",
+			"label": "Defosit.com",
 			"mobileWidth": "100%",
 			"width": "800px",
 			"height": "114px",
@@ -210,7 +210,7 @@
 			"variantFormats": {
 				"/media/banners/defosit-landscape-animated.avif": ["avif", "gif"]
 			},
-			"label": "DEFOSIT.COM",
+			"label": "Defosit.com",
 			"mobileWidth": "100%",
 			"width": "800px",
 			"height": "114px",
@@ -258,7 +258,7 @@
 			"variantFormats": {
 				"/media/banners/defosit-landscape-animated.avif": ["avif", "gif"]
 			},
-			"label": "DEFOSIT.COM",
+			"label": "Defosit.com",
 			"mobileWidth": "100%",
 			"width": "800px",
 			"height": "114px",
@@ -290,7 +290,7 @@
 			"variantFormats": {
 				"/media/banners/defosit-portrait-animated.avif": ["avif", "gif"]
 			},
-			"label": "DEFOSIT.COM",
+			"label": "Defosit.com",
 			"mobile_only": true,
 			"disabled": false,
 			"width": "350px",
@@ -336,7 +336,7 @@
 			"variantFormats": {
 				"/media/banners/defosit-landscape-animated.avif": ["avif", "gif"]
 			},
-			"label": "DEFOSIT.COM",
+			"label": "Defosit.com",
 			"mobileWidth": "100%",
 			"width": "800px",
 			"height": "114px",
@@ -368,7 +368,7 @@
 			"variantFormats": {
 				"/media/banners/defosit-portrait-animated.avif": ["avif", "gif"]
 			},
-			"label": "DEFOSIT.COM",
+			"label": "Defosit.com",
 			"mobile_only": false,
 			"disabled": false,
 			"width": "350px",
