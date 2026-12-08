@@ -24,6 +24,7 @@ interface ChangerRate {
 
 const EXCLUDED = new Set(['market', 'binance', 'paypal']);
 const NEWEST = [
+	'defosit',
 	'senjaropay',
 	'senjaro', // its code until the rename
 	'hyperfx',
@@ -34,7 +35,6 @@ const NEWEST = [
 	'gate',
 	'karsa',
 	'mavapay',
-	'nsave',
 	'cardtonic'
 ];
 
