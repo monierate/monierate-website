@@ -62,7 +62,6 @@
 	const allHeadlines: Headline[] = [
 		{
 			...selected_partner_top,
-			disabled: true,
 			gradient: {
 				base: '#0A2A4D',
 				from: '#041E38',
@@ -76,7 +75,6 @@
 			text: 'Move Naira and USDT at scale for your business',
 			shortText: 'FX at scale for businesses',
 			cta: 'Get started',
-			disabled: true,
 			gradient: {
 				base: '#0A2A4D',
 				from: '#041E38',
@@ -86,28 +84,15 @@
 		},
 		{
 			link: 'https://defosit.com/?utm_source=monierate&utm_medium=banner&utm_campaign=defosit_launch',
-			brand: 'Defosit',
-			text: 'Direct to bank crypto deposits, paid into your own bank account',
-			shortText: 'Crypto deposits direct to your bank',
-			cta: 'Start now',
+			brand: 'Defosit.com',
+			text: 'is now on Monierate',
+			shortText: 'Now on Monierate',
+			cta: 'Learn more',
 			gradient: {
 				base: '#111111',
 				from: '#050505',
 				via: '#1C1C1C',
 				to: '#4A4A4A'
-			}
-		},
-		{
-			link: 'https://usedivest.onelink.me/iccy/tdrrdxc0?ref=monierate&utm_source=monierate&utm_medium=referral',
-			brand: 'Divest',
-			text: 'Get competitive crypto exchange rates',
-			shortText: 'Competitive crypto rates',
-			cta: 'Download',
-			gradient: {
-				base: '#0E3B2A',
-				from: '#0A2C20',
-				via: '#12704A',
-				to: '#22A868'
 			}
 		},
 		{
@@ -121,49 +106,6 @@
 				from: '#141B08',
 				via: '#4A6A1A',
 				to: '#9CC43F'
-			}
-		},
-		{
-			link: '/exchanges/quickchain',
-			brand: 'QuickChain',
-			// Quotes USD/USDT/USDC-NGN only.
-			markets: ['NGN'],
-			text: 'is now on Monierate',
-			shortText: 'Now on Monierate',
-			cta: 'View profile',
-			gradient: {
-				base: '#311227',
-				from: '#240E1D',
-				via: '#921745',
-				to: '#DD4E33'
-			}
-		},
-		{
-			link: '/exchanges/divest',
-			brand: 'Divest',
-			text: 'is now on Monierate',
-			shortText: 'Now on Monierate',
-			cta: 'View profile',
-			gradient: {
-				base: '#0E3B2A',
-				from: '#0A2C20',
-				via: '#12704A',
-				to: '#22A868'
-			}
-		},
-		{
-			link: '/exchanges/numofx',
-			brand: 'NumoFX',
-			// Quotes off the USDC/cNGN book only.
-			markets: ['NGN'],
-			text: 'is now on Monierate',
-			shortText: 'Now on Monierate',
-			cta: 'View profile',
-			gradient: {
-				base: '#0F2E28',
-				from: '#0A2019',
-				via: '#12664F',
-				to: '#1FCB8C'
 			}
 		}
 	].filter((headline) => !headline.disabled);
