@@ -27,12 +27,10 @@ export const createBannerStore = () => {
             update(state => {
                 const currentIndex = state.get(bannerName) || 0;
 
-                // First visit - random index
-                if (isFirstVisit && total > 1) {
-                    newIndex = Math.floor(Math.random() * total);
-                }
-                // Subsequent visits - next in sequence
-                else if (total > 1) {
+                // First visit starts at the first advert, so the order in
+                // adverts.json is the order visitors see. Later visits move on
+                // to the next one in sequence.
+                if (!isFirstVisit && total > 1) {
                     newIndex = (currentIndex + 1) % total;
                 }
 
