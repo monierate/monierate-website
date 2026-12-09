@@ -107,6 +107,19 @@
 				via: '#4A6A1A',
 				to: '#9CC43F'
 			}
+		},
+		{
+			link: '/exchanges/bovarefill',
+			brand: 'BovaRefill',
+			text: 'is now on Monierate',
+			shortText: 'Now on Monierate',
+			cta: 'View profile',
+			gradient: {
+				base: '#2A1206',
+				from: '#160903',
+				via: '#7A2A0C',
+				to: '#FE5D1F'
+			}
 		}
 	].filter((headline) => !headline.disabled);
 
