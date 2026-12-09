@@ -19,6 +19,7 @@
 	import { quintOut } from 'svelte/easing';
 	import { page } from '$app/stores';
 	import { bannerStore } from '$lib/stores/banner-store';
+	import { firstOfGroups, claimFromGroups } from '$lib/utils/advertGroups';
 
 	export let name: keyof typeof Adverts;
 	export let width: string | null = null;
@@ -42,11 +43,9 @@
 	const raw = Adverts[name];
 	const notFound = !(name in Adverts);
 
-	if (Array.isArray(raw)) {
-		banners = raw.filter(isValid);
-	} else if (isValid(raw)) {
-		banners = [raw];
-	}
+	// Every advert that can show here; banners keeps one per group.
+	const eligible: any[] = Array.isArray(raw) ? raw.filter(isValid) : isValid(raw) ? [raw] : [];
+	banners = firstOfGroups(eligible);
 
 	// Initialize with server data if available
 	if (bannerIndexes && name in bannerIndexes) {
@@ -80,17 +79,30 @@
 	}
 
 	onMount(() => {
+		// Pick which member of each group (the HyperFX adverts, say) this slot
+		// shows, unlike the ones other slots on the page are showing. Done on
+		// the client only, like variants below.
+		const claim = claimFromGroups(eligible);
+		banners = claim.ads;
 		current = bannerStore.getNextIndex(name, banners.length, isFirstVisit);
 		isFirstVisit = false;
 
-		// Set up page navigation tracking for subsequent page views
+		// Set up page navigation tracking for subsequent page views. A store
+		// subscription fires once right away; skip it so the banner picked
+		// above is not advanced before the visitor ever sees it.
+		let initial = true;
 		const unsubscribe = page.subscribe(() => {
+			if (initial) {
+				initial = false;
+				return;
+			}
 			current = bannerStore.getNextIndex(name, banners.length, false);
 		});
 
 		startInterval();
 
 		return () => {
+			claim.release();
 			unsubscribe();
 			if (interval) clearInterval(interval);
 		};

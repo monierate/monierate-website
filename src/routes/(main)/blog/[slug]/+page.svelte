@@ -2,6 +2,7 @@
 	import * as config from '$lib/blog/config';
 	import { formatDate } from '$lib/blog/utils.js';
 	import { onMount } from 'svelte';
+	import { claimMember, firstOfGroups, membersByGroup } from '$lib/utils/advertGroups';
 
 	export let data;
 	let content = data.content;
@@ -22,14 +23,20 @@
 			headings = articleElement?.querySelectorAll('h3');
 		}
 
-		const advertArray = (Array.isArray(adverts) ? adverts : [adverts]).filter(Boolean) as {
+		const allAdverts = (Array.isArray(adverts) ? adverts : [adverts]).filter(Boolean) as {
 			label: string;
 			image: string;
 			variants?: string[];
+			group?: string;
 			url: string;
 			width?: string;
 			height?: string;
 		}[];
+		// A group (the HyperFX adverts, say) takes one turn in the rotation, and
+		// each time it comes up a member is dealt out unlike those shown elsewhere
+		// on the page, so the ads near the top and bottom differ.
+		const advertArray = firstOfGroups(allAdverts);
+		const groupMembers = membersByGroup(allAdverts);
 		const numberOfAdverts = advertArray.length;
 
 		if (numberOfAdverts === 0) return;
@@ -37,7 +44,15 @@
 		// Insert 1 ad every 3 headings (scales naturally with content length)
 		const HEADINGS_PER_AD = 3;
 
-		function insertAd(advert: typeof advertArray[0], anchor: Element) {
+		const releases: (() => void)[] = [];
+
+		function insertAd(slot: typeof advertArray[0], anchor: Element) {
+			let advert = slot;
+			if (slot.group) {
+				const claim = claimMember(groupMembers.get(slot.group)!);
+				releases.push(claim.release);
+				advert = claim.ad;
+			}
 			const img = document.createElement('img');
 			img.src = advert.variants?.length
 				? advert.variants[Math.floor(Math.random() * advert.variants.length)]
@@ -82,6 +97,8 @@
 		if (adsInserted === 0 && headings && headings.length > 0) {
 			insertAd(advertArray[0], headings[0]);
 		}
+
+		return () => releases.forEach((release) => release());
 	});
 </script>
 
