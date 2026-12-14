@@ -120,6 +120,19 @@
 				via: '#7A2A0C',
 				to: '#FE5D1F'
 			}
+		},
+		{
+			link: '/exchanges/ledig',
+			brand: 'Ledig',
+			text: 'is now on Monierate',
+			shortText: 'Now on Monierate',
+			cta: 'View profile',
+			gradient: {
+				base: '#100442',
+				from: '#08021F',
+				via: '#2A2C9A',
+				to: '#4361EE'
+			}
 		}
 	].filter((headline) => !headline.disabled);
 
