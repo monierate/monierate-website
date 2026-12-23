@@ -1,6 +1,8 @@
 <script lang="ts">
 	import { ACCOUNT_URL, BOOKING_URL } from '$lib/config';
 	import type { FooterProvider } from '$lib/server/footerProviders';
+	import { monierateAppLink, MONIERATE_APP_NAME } from '$lib/utils/monierateApp';
+	import AndroidIcon from '$lib/components/monierate-app/AndroidIcon.svelte';
 
 	// The visitor's region: its index contributors, and its country's code pages.
 	// Built in the layout's server load (see $lib/server/footerProviders).
@@ -50,6 +52,20 @@
 				<span class="font-bold text-xl block mb-2 text-gray-800 dark:text-gray-300"
 					>hello@monierate.com</span
 				>
+			</span>
+
+			<span class="block mb-8">
+				<h3 class="font-bold block mb-3 text-gray-800 dark:text-gray-300">{MONIERATE_APP_NAME}</h3>
+				<!-- A full page load, so /app can send Android phones straight to Google Play. -->
+				<a
+					href={monierateAppLink('footer')}
+					data-sveltekit-reload
+					class="inline-flex items-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold no-underline transition-colors hover:bg-[var(--table-hover)]"
+					style="background: var(--card-bg); border: 1px solid var(--card-border); color: var(--text-primary);"
+				>
+					<AndroidIcon size={18} class="text-[#34A853]" />
+					Download for Android
+				</a>
 			</span>
 
 			<span class="block mb-8">

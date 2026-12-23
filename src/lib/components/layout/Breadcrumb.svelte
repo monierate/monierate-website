@@ -1,5 +1,9 @@
 <script lang="ts">
 	import { page } from '$app/stores';
+	import { MONIERATE_APP_NAME } from '$lib/utils/monierateApp';
+
+	// Pages whose crumb isn't their path.
+	const labels: Record<string, string> = { app: MONIERATE_APP_NAME };
 
 	// get the current page path
 	$: paths = $page.url.pathname.split('/');
@@ -53,7 +57,7 @@
 						<path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
 					</svg>
 				</span>
-				<span class="text-gray-700 dark:text-gray-300">{currentPath}</span>
+				<span class="text-gray-700 dark:text-gray-300">{labels[currentPath] ?? currentPath}</span>
 			</span>
 		</div>
 	</div>
