@@ -25,11 +25,11 @@
 		}
 	]);
 
-	// Single-quote example from docs.monierate.com/api-reference/rates/latest (response trimmed)
-	const sample = $derived(ng ? { quote: 'NGN', rate: '1608.50' } : { quote: 'USD', rate: '1.0004' });
-	const url = $derived(`https://api.monierate.com/core/rates/latest.json?base=USDT&quote=${sample.quote}`);
+	// Default example from docs.monierate.com/api-reference/rates/latest (currencies trimmed).
+	// No `quote` here: with one, the API returns `rates` as a bare number instead of a map.
+	const url = 'https://api.monierate.com/core/rates/latest.json?base=USD';
 
-	const tabs = $derived([
+	const tabs = [
 		{
 			id: 'curl',
 			label: 'cURL',
@@ -57,7 +57,7 @@ res = requests.<span class="fn">get</span>(
 )
 data = res.<span class="fn">json</span>()[<span class="s">"data"</span>]`
 		}
-	]);
+	];
 
 	let active = $state('curl');
 	const activeTab = $derived(tabs.find((t) => t.id === active) ?? tabs[0]);
@@ -133,10 +133,23 @@ data = res.<span class="fn">json</span>()[<span class="s">"data"</span>]`
 
 			<pre class="code"><code>{'{'}
   <span class="k">"status"</span>: <span class="s">"success"</span>,
+  <span class="k">"message"</span>: <span class="s">"retrieved"</span>,
   <span class="k">"data"</span>: {'{'}
-    <span class="k">"base"</span>: <span class="s">"USDT"</span>,
-    <span class="k">"market"</span>: <span class="s">"mid"</span>,
-    <span class="k">"rates"</span>: <span class="n">{sample.rate}</span>
+    <span class="k">"timestamp"</span>: <span class="n">1717689600000</span>,
+    <span class="k">"base"</span>: <span class="s">"USD"</span>,
+    <span class="k">"market"</span>: <span class="s">"parallel"</span>,
+    <span class="k">"rates"</span>: {'{'}
+      <span class="k">"EUR"</span>: <span class="n">0.87</span>,
+      <span class="k">"GHS"</span>: <span class="n">11.76</span>,
+      <span class="k">"NGN"</span>: <span class="n">1374.06</span>,
+      <span class="p">…</span>
+    {'}'},
+    <span class="k">"sources"</span>: {'{'}
+      <span class="k">"EUR"</span>: <span class="s">"mid"</span>,
+      <span class="k">"GHS"</span>: <span class="s">"parallel"</span>,
+      <span class="k">"NGN"</span>: <span class="s">"parallel"</span>,
+      <span class="p">…</span>
+    {'}'}
   {'}'}
 {'}'}</code></pre>
 		</div>
