@@ -70,7 +70,7 @@
 						Use {MONIERATE_APP_NAME}
 					</p>
 					<p class="truncate text-[11px] sm:text-xs text-gray-500 dark:text-gray-400">
-						Today's rates, now on Android
+						Today's rates on Android
 					</p>
 				</div>
 				<GooglePlayBadge source="banner" height={32} />
