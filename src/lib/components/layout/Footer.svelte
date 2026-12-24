@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { ACCOUNT_URL, BOOKING_URL } from '$lib/config';
+	import { ACCOUNT_URL, AI_ASSISTANTS_URL, BOOKING_URL } from '$lib/config';
 	import type { FooterProvider } from '$lib/server/footerProviders';
 	import { MONIERATE_APP_NAME } from '$lib/utils/monierateApp';
 	import GooglePlayBadge from '$lib/components/monierate-app/GooglePlayBadge.svelte';
@@ -30,6 +30,9 @@
 			<h3 class="font-bold">Tools</h3>
 			<ul class="py-4 converter-list">
 				<li><a href="/api">Currency API</a></li>
+				<li>
+					<a href={AI_ASSISTANTS_URL} target="_blank" rel="noopener">Monierate for Claude &amp; ChatGPT</a>
+				</li>
 				<li><a href="/converter">Currency Converter</a></li>
 				<li><a href="/{country}/ussd-codes">Bank USSD Codes</a></li>
 				<li><a href="/{country}/swift-codes">SWIFT Codes</a></li>

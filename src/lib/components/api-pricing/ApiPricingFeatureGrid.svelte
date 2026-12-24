@@ -57,7 +57,7 @@
 		},
 		{
 			title: 'MCP Server for AI Agents',
-			body: 'Connect Claude, ChatGPT, Cursor and other MCP clients, then ask for rates in plain language.',
+			body: 'Find Monierate in Claude’s connector directory, or connect ChatGPT, Cursor and other MCP clients.',
 			icon: 'M12 2a4 4 0 0 1 4 4v1h1a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-7a3 3 0 0 1 3-3h1V6a4 4 0 0 1 4-4zM9 13h.01M15 13h.01'
 		},
 		{
