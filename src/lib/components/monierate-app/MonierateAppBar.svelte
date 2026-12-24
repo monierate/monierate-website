@@ -62,18 +62,18 @@
 					alt=""
 					width="44"
 					height="44"
-					class="h-9 w-9 sm:h-10 sm:w-10 shrink-0 rounded-xl"
+					class="h-8 w-8 sm:h-10 sm:w-10 shrink-0 rounded-xl"
 					loading="lazy"
 				/>
 				<div class="min-w-0 flex-1">
-					<p class="truncate text-sm font-semibold text-gray-900 dark:text-white">
-						{MONIERATE_APP_NAME}
+					<p class="truncate text-[13px] sm:text-sm font-semibold text-gray-900 dark:text-white">
+						Use {MONIERATE_APP_NAME}
 					</p>
 					<p class="truncate text-[11px] sm:text-xs text-gray-500 dark:text-gray-400">
 						Today's rates, now on Android
 					</p>
 				</div>
-				<GooglePlayBadge source="banner" height={36} />
+				<GooglePlayBadge source="banner" height={32} />
 			</div>
 		</div>
 	</div>
