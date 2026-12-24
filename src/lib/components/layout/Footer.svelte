@@ -156,7 +156,7 @@
 	}
 	/* Dark link colour written with :global, not `dark:` in @apply: Svelte scopes
 	   the html.light-only / html.dark-only check inside the dark variant, so it
-	   never matches and api-pricing (light by default) got the dark colour. */
+	   never matches and /api (light by default) got the dark colour. */
 	@media (prefers-color-scheme: dark) {
 		:global(html:not(.light-only)) footer .converter-list a {
 			@apply text-gray-300;

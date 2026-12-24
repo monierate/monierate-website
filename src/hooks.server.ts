@@ -18,7 +18,7 @@ const securityHeaders = {
 const removeHeaders = ['Public-Key-Pins', 'X-Powered-By', 'X-AspNet-Version'];
 
 // Keep in sync with marketingPages in src/routes/(main)/+layout.svelte
-const API_THEME_PATHS = ['/api-pricing'];
+const API_THEME_PATHS = ['/api'];
 
 export const handle: Handle = async ({ event, resolve }) => {
 	const moved = renamedProviderPath(event.url.pathname);
@@ -27,7 +27,7 @@ export const handle: Handle = async ({ event, resolve }) => {
 	// Cloudflare country (ISO-2)
 	event.locals.ucountry = event.request.headers.get('cf-ipcountry') ?? '';
 
-	// api-pricing ignores the OS theme: tag <html> with the visitor's chosen theme
+	// The API page ignores the OS theme: tag <html> with the visitor's chosen theme
 	// (light by default) so the first paint is already right
 	const themed = API_THEME_PATHS.includes(event.url.pathname);
 	const htmlClass = themeClass(parseApiTheme(event.cookies.get(API_THEME_COOKIE)));
