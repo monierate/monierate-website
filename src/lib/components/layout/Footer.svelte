@@ -1,6 +1,8 @@
 <script lang="ts">
 	import { ACCOUNT_URL, BOOKING_URL } from '$lib/config';
 	import type { FooterProvider } from '$lib/server/footerProviders';
+	import { MONIERATE_APP_NAME } from '$lib/utils/monierateApp';
+	import GooglePlayBadge from '$lib/components/monierate-app/GooglePlayBadge.svelte';
 
 	// The visitor's region: its index contributors, and its country's code pages.
 	// Built in the layout's server load (see $lib/server/footerProviders).
@@ -50,6 +52,11 @@
 				<span class="font-bold text-xl block mb-2 text-gray-800 dark:text-gray-300"
 					>hello@monierate.com</span
 				>
+			</span>
+
+			<span class="block mb-8">
+				<h3 class="font-bold block mb-3 text-gray-800 dark:text-gray-300">{MONIERATE_APP_NAME}</h3>
+				<GooglePlayBadge source="footer" height={44} />
 			</span>
 
 			<span class="block mb-8">

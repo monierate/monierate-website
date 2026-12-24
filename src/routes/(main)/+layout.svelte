@@ -13,8 +13,7 @@
 	import MarketTicker from '$lib/components/layout/MarketTicker.svelte';
 	import Breadcrumb from '$lib/components/layout/Breadcrumb.svelte';
 	// import PromotionBar from '$lib/components/layout/PromotionBar.svelte';
-	import MarketInsightBanner from '$lib/components/layout/MarketInsightBanner.svelte';
-	import { ACCOUNT_URL } from '$lib/config';
+	import MonierateAppBar from '$lib/components/monierate-app/MonierateAppBar.svelte';
 	import Notification from '$lib/components/layout/Notification.svelte';
 	import { getUserCountryClient } from '$lib/utils/userCountry';
 	import { syncDefaultCurrency } from '$lib/stores/defaultCurrency';
@@ -85,6 +84,6 @@
 
 <Footer providers={data.footer.providers} country={data.footer.country} />
 <!-- <PromotionBar marketAvgRate={data.market_avg_rate} /> -->
-<MarketInsightBanner variant="sticky" link="{ACCOUNT_URL}/auth/signup" />
+<MonierateAppBar />
 <Notification />
 

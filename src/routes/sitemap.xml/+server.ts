@@ -361,6 +361,7 @@ function buildEntries(
 		{ path: '/converter', changefreq: 'daily', priority: 0.9, lastmod: now },
 		{ path: '/blog', changefreq: 'daily', priority: 0.7 },
 		{ path: '/api', changefreq: 'monthly', priority: 0.6 },
+		{ path: '/app', changefreq: 'monthly', priority: 0.6 },
 		{ path: '/pricing', changefreq: 'monthly', priority: 0.6 },
 		{ path: '/api-pricing', changefreq: 'monthly', priority: 0.6 },
 		{ path: '/bank-codes', changefreq: 'weekly', priority: 0.6 },
