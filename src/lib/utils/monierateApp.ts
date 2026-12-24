@@ -1,9 +1,9 @@
 /**
  * The Monierate App, and every link the site uses to send people to it.
  *
- * It's on Google Play only for now. Every link goes through /app, which sends
- * Android phones straight to the listing and shows everyone else the download
- * page, so one URL works on the banner, the footer, social posts and a QR code.
+ * It's on Google Play only for now. The badges on the site link straight to
+ * the listing. /app is the link to share (social posts, the QR code): it sends
+ * Android phones to the listing and shows everyone else the download page.
  */
 
 export const MONIERATE_APP_NAME = 'Monierate App';
@@ -17,11 +17,6 @@ const SOURCES: readonly AppLinkSource[] = ['banner', 'footer', 'qr', 'page', 'si
 
 export function appLinkSource(value: string | null | undefined): AppLinkSource {
 	return SOURCES.includes(value as AppLinkSource) ? (value as AppLinkSource) : 'site';
-}
-
-/** The site's own link to the app, tagged with where it was clicked. */
-export function monierateAppLink(source: AppLinkSource): string {
-	return `/app?from=${source}`;
 }
 
 /**

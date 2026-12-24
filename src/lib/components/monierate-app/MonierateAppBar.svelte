@@ -9,8 +9,8 @@
 	import { onMount } from 'svelte';
 	import { page } from '$app/state';
 	import { getCookie, setCookie } from '$lib/functions';
-	import { appDevice, monierateAppLink, MONIERATE_APP_NAME } from '$lib/utils/monierateApp';
-	import AndroidIcon from './AndroidIcon.svelte';
+	import { appDevice, MONIERATE_APP_NAME } from '$lib/utils/monierateApp';
+	import GooglePlayBadge from './GooglePlayBadge.svelte';
 
 	const COOKIE = 'monierate_app_bar';
 	const DISMISS_DAYS = 7;
@@ -73,15 +73,7 @@
 						Today's rates, now on Android
 					</p>
 				</div>
-				<!-- A full page load, so /app can send Android phones straight to Google Play. -->
-				<a
-					href={monierateAppLink('banner')}
-					data-sveltekit-reload
-					class="shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-blue-600 px-3 sm:px-4 py-1.5 text-xs sm:text-sm font-semibold text-white hover:bg-blue-700 focus:outline-none"
-				>
-					<AndroidIcon size={14} />
-					Get it
-				</a>
+				<GooglePlayBadge source="banner" height={36} />
 			</div>
 		</div>
 	</div>

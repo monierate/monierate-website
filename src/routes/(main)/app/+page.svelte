@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { MONIERATE_APP_NAME } from '$lib/utils/monierateApp';
 	import AndroidIcon from '$lib/components/monierate-app/AndroidIcon.svelte';
+	import GooglePlayBadge from '$lib/components/monierate-app/GooglePlayBadge.svelte';
 
 	let { data } = $props();
 
@@ -77,15 +78,7 @@
 				{/each}
 			</ul>
 
-			<a href={data.playUrl} class="mt-8 inline-block" rel="noopener">
-				<img
-					src="/media/app/google-play-badge.png"
-					alt="Get it on Google Play"
-					width="646"
-					height="250"
-					class="h-[72px] w-auto -ml-3"
-				/>
-			</a>
+			<GooglePlayBadge source={data.source} height={56} class="mt-8" />
 		</div>
 
 		{#if data.device === 'desktop'}

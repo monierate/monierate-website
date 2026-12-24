@@ -12,6 +12,7 @@ export const load: PageServerLoad = ({ request, url }) => {
 
 	return {
 		device,
-		playUrl: monierateAppPlayUrl(source === 'site' ? 'page' : source)
+		// The page's own badge: tagged with where the visitor came from, or `page`.
+		source: source === 'site' ? ('page' as const) : source
 	};
 };

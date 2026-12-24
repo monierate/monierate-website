@@ -1,12 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { appDevice, appLinkSource, monierateAppLink, monierateAppPlayUrl } from './monierateApp';
+import { appDevice, appLinkSource, monierateAppPlayUrl } from './monierateApp';
 
 describe('Monierate App links', () => {
-	it('tags the site link with where it was clicked', () => {
-		expect(monierateAppLink('banner')).toBe('/app?from=banner');
-		expect(monierateAppLink('footer')).toBe('/app?from=footer');
-	});
-
 	it('keeps only known sources', () => {
 		expect(appLinkSource('qr')).toBe('qr');
 		expect(appLinkSource('footer')).toBe('footer');
