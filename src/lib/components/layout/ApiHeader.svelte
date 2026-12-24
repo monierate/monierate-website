@@ -28,14 +28,14 @@
 					src="/favicon-blue-1.png"
 					width="32px"
 					height="32px"
-					class="block dark:hidden md:hidden h-10 w-10"
+					class="block dark:hidden md:hidden h-10 w-10 rounded-lg"
 					alt="Monierate Logo"
 				/>
 				<img
-					src="/favicon-white-1.png"
+					src="/favicon-blue-white-1.png"
 					width="32px"
 					height="32px"
-					class="hidden dark:block md:dark:hidden h-10 w-10"
+					class="hidden dark:block md:dark:hidden h-10 w-10 rounded-lg"
 					alt="Monierate Logo"
 				/>
 				<!-- Desktop: full logo -->
