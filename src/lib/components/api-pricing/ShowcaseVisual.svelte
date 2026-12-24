@@ -23,7 +23,7 @@
 					quote: 'USD',
 					pair: 'usdtusd',
 					currencyWord: 'dollars',
-					best: '{sample.best}',
+					best: 'Binance is paying the most, at $1.0004 per USDT, ahead of Bybit and KuCoin.',
 					rows: [
 						{ name: 'Binance', icon: 'binance.svg', buy: '1.0009', sell: '1.0004' },
 						{ name: 'Bybit', icon: 'bybit.svg', buy: '1.0008', sell: '1.0002' },
@@ -67,7 +67,7 @@
 			<div class="mono cmd">claude mcp add --transport http monierate https://mcp.monierate.xyz/mcp</div>
 			<div class="bubble ask">Which exchange is paying the most for USDT in {sample.currencyWord} right now?</div>
 			<div class="tool mono">get_provider_rates("{sample.pair}")</div>
-			<div class="bubble reply">Binance is paying the most, at $1.0004 per USDT, ahead of Bybit and KuCoin.</div>
+			<div class="bubble reply">{sample.best}</div>
 		</div>
 	{:else if variant === 'stablecoin'}
 		<div class="panel">
