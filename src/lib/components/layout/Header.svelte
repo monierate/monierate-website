@@ -76,16 +76,16 @@
 					src="/favicon-blue-1.png"
 					width="32px"
 					height="32px"
-					class="block dark:hidden md:hidden h-10 w-10 mr-3"
+					class="block dark:hidden md:hidden h-10 w-10 rounded-lg mr-3"
 					alt="Monierate Logo"
 					loading="lazy"
 				/>
 				<!-- Mobile: favicon (dark mode) -->
 				<img
-					src="/favicon-white-1.png"
+					src="/favicon-blue-white-1.png"
 					width="32px"
 					height="32px"
-					class="hidden dark:block md:dark:hidden h-10 w-10 mr-3"
+					class="hidden dark:block md:dark:hidden h-10 w-10 rounded-lg mr-3"
 					alt="Monierate Logo"
 					loading="lazy"
 				/>

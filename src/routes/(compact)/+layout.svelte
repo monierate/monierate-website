@@ -18,16 +18,16 @@
 				src="/favicon-blue-1.png"
 				width="32"
 				height="32"
-				class="block dark:hidden md:hidden h-10 w-10"
+				class="block dark:hidden md:hidden h-10 w-10 rounded-lg"
 				alt="Monierate"
 				loading="lazy"
 			/>
 			<!-- Mobile: favicon (dark mode) -->
 			<img
-				src="/favicon-white-1.png"
+				src="/favicon-blue-white-1.png"
 				width="32"
 				height="32"
-				class="hidden dark:block md:dark:hidden h-10 w-10"
+				class="hidden dark:block md:dark:hidden h-10 w-10 rounded-lg"
 				alt="Monierate"
 				loading="lazy"
 			/>
