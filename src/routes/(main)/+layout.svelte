@@ -28,7 +28,7 @@
 	$: if (browser) syncDefaultCurrency(data.defaultCurrency);
 
 	// API marketing pages: swap the default header and ticker for the API header
-	const marketingPages = ['/api-pricing'];
+	const marketingPages = ['/api'];
 	$: isMarketingPage = marketingPages.includes($page.url.pathname);
 
 	// Marketing pages ignore the OS theme and use the header toggle (light by default).

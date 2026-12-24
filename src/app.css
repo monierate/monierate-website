@@ -46,7 +46,7 @@
     --scrollbar-thumb: #d1d5db;
 }
 
-/* api-pricing ignores the OS theme. hooks.server.ts and the (main) layout tag
+/* The API page (/api) ignores the OS theme. hooks.server.ts and the (main) layout tag
    <html> with light-only (default, with stronger text and a white page for
    legibility) or dark-only (chosen with the header toggle). */
 :root.dark-only {

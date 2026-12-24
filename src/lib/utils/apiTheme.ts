@@ -1,4 +1,4 @@
-// The API landing page (api-pricing) ignores the OS theme. It defaults to light and
+// The API landing page (/api) ignores the OS theme. It defaults to light and
 // lets visitors switch with the header toggle. The choice lives in a cookie so the
 // server can render the right <html> class on the first paint (see hooks.server.ts).
 

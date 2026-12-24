@@ -12,7 +12,6 @@
 					pair: 'usdtngn',
 					currencyWord: 'naira',
 					best: 'Binance P2P is paying the most, at ₦1,608.50 per USDT, ahead of Bybit and Quidax.',
-					rate: '1608.50',
 					rows: [
 						{ name: 'Binance P2P', icon: 'binance_p2p.svg', buy: '1,613.00', sell: '1,608.50' },
 						{ name: 'Bybit', icon: 'bybit.svg', buy: '1,611.40', sell: '1,606.90' },
@@ -24,8 +23,7 @@
 					quote: 'USD',
 					pair: 'usdtusd',
 					currencyWord: 'dollars',
-					best: '{sample.best}',
-					rate: '1.0004',
+					best: 'Binance is paying the most, at $1.0004 per USDT, ahead of Bybit and KuCoin.',
 					rows: [
 						{ name: 'Binance', icon: 'binance.svg', buy: '1.0009', sell: '1.0004' },
 						{ name: 'Bybit', icon: 'bybit.svg', buy: '1.0008', sell: '1.0002' },
@@ -59,7 +57,7 @@
 				<div>&nbsp;&nbsp;headers: {'{'} api_key: <span class="str">KEY</span> {'}'}</div>
 				<div>{'}'});</div>
 				<div><span class="kw">const</span> {'{'} data {'}'} = <span class="kw">await</span> res.<span class="fn">json</span>();</div>
-				<div class="cm">// data.rates.{sample.quote} = {sample.rate}</div>
+				<div class="cm">// data.rates.{ng ? 'NGN = 1374.06' : 'EUR = 0.87'}</div>
 			</div>
 			<div class="badge-ok">200 OK in 100ms</div>
 		</div>
@@ -69,7 +67,7 @@
 			<div class="mono cmd">claude mcp add --transport http monierate https://mcp.monierate.xyz/mcp</div>
 			<div class="bubble ask">Which exchange is paying the most for USDT in {sample.currencyWord} right now?</div>
 			<div class="tool mono">get_provider_rates("{sample.pair}")</div>
-			<div class="bubble reply">Binance is paying the most, at $1.0004 per USDT, ahead of Bybit and KuCoin.</div>
+			<div class="bubble reply">{sample.best}</div>
 		</div>
 	{:else if variant === 'stablecoin'}
 		<div class="panel">

@@ -1,5 +1,4 @@
 import type { PageServerLoad } from './$types';
-import currencySymbols from '$data/currency-symbols.json';
 import { parseJSONSafe } from '$lib/functions';
 
 export const load: PageServerLoad = async ({ fetch }) => {
@@ -8,9 +7,8 @@ export const load: PageServerLoad = async ({ fetch }) => {
   try {
     const response = await fetch(`/api/pricing/get_all_pricing`);
     if (response.ok) {
-      subscriptionPlans = await response.json();
-      subscriptionPlans = parseJSONSafe(subscriptionPlans);
-      subscriptionPlans = subscriptionPlans.data;
+      const parsed: any = parseJSONSafe(await response.json());
+      subscriptionPlans = parsed?.data ?? [];
     } else {
       console.error(`Failed to fetch subscription plans. Status: ${response.status}`);
     }
@@ -18,8 +16,5 @@ export const load: PageServerLoad = async ({ fetch }) => {
     console.error('Error fetching subscription plans:', error);
   }
 
-  return {
-    currencySymbols,
-    subscriptionPlans,
-  };
+  return { subscriptionPlans };
 };
