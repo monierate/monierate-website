@@ -39,7 +39,7 @@
 	const faqExtra = [
 		{
 			q: 'Can I use Monierate with AI agents?',
-			a: 'Yes. Monierate runs a remote MCP server at https://mcp.monierate.xyz/mcp. Add it to Claude, ChatGPT, Cursor or any MCP client, sign in, and ask for rates in plain language. Calls are billed like normal API requests.'
+			a: 'Yes. In Claude, search for Monierate in the connector directory. In ChatGPT, Cursor or any other MCP client, add our server at https://mcp.monierate.xyz/mcp. Sign in, then ask for rates in plain language. Calls are billed like normal API requests.'
 		}
 	];
 </script>

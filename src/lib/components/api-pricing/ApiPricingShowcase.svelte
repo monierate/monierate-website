@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { ACCOUNT_URL } from '$lib/config';
+	import { ACCOUNT_URL, AI_ASSISTANTS_URL, CLAUDE_LISTING_URL } from '$lib/config';
 	import ShowcaseVisual from './ShowcaseVisual.svelte';
 	import { isNaira, type PricingCurrency } from './currency';
 
@@ -14,6 +14,7 @@
 		visual: 'speed' | 'developer' | 'mcp' | 'stablecoin' | 'reliable' | 'markets';
 		points: Point[];
 		cta?: boolean;
+		links?: { label: string; href: string }[];
 	};
 
 	const sections: Section[] = $derived([
@@ -54,10 +55,14 @@
 			intro:
 				'Monierate runs a remote MCP server, so Claude, ChatGPT, Cursor and other AI assistants can read our rates for you. Connect once, then ask in plain language.',
 			visual: 'mcp',
+			links: [
+				{ label: 'Add to Claude', href: CLAUDE_LISTING_URL },
+				{ label: 'See how to connect', href: AI_ASSISTANTS_URL }
+			],
 			points: [
 				{
 					title: 'Connect in One Step',
-					body: 'Add https://mcp.monierate.xyz/mcp as a connector and sign in. Clients that cannot sign in can use your API key instead.'
+					body: 'In Claude, search for Monierate in the connector directory and sign in. In other assistants, add https://mcp.monierate.xyz/mcp. Clients that cannot sign in can use your API key instead.'
 				},
 				{
 					title: 'Same Rates, Same Billing',
@@ -160,6 +165,16 @@
 							</li>
 						{/each}
 					</ul>
+
+					{#if s.links}
+						<div class="flex flex-wrap gap-x-6 gap-y-2 mt-6">
+							{#each s.links as link}
+								<a href={link.href} target="_blank" rel="noopener noreferrer" class="text-[15px] font-semibold" style="color: var(--accent);">
+									{link.label} →
+								</a>
+							{/each}
+						</div>
+					{/if}
 				</div>
 			</div>
 		</div>

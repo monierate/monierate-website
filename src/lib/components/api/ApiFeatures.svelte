@@ -24,6 +24,11 @@
 			title: 'Dashboard included free',
 			body: 'Market Insight and Analytics Dashboard access is free on every plan, always.',
 			icon: 'M3 3h7v9H3zM14 3h7v5h-7zM14 12h7v9h-7zM3 16h7v5H3z'
+		},
+		{
+			title: 'Works in your AI assistant',
+			body: 'Find Monierate in Claude’s connector directory, or add our MCP server to ChatGPT and Cursor.',
+			icon: 'M12 2a4 4 0 0 1 4 4v1h1a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-7a3 3 0 0 1 3-3h1V6a4 4 0 0 1 4-4zM9 13h.01M15 13h.01'
 		}
 	];
 </script>

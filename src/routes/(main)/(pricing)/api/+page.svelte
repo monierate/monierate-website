@@ -7,6 +7,13 @@
 	import ApiCta from '$lib/components/api/ApiCta.svelte';
 
 	export let data: any;
+
+	const faqExtra = [
+		{
+			q: 'Can I use Monierate in Claude, ChatGPT or other AI assistants?',
+			a: 'Yes. In Claude, search for Monierate in the connector directory. In ChatGPT, Cursor or any other MCP client, add our server at https://mcp.monierate.xyz/mcp. Sign in, then ask for rates in plain language. Calls are billed like normal API requests.'
+		}
+	];
 </script>
 
 <svelte:head>
@@ -29,5 +36,5 @@
 <ApiCodeDemo />
 <ApiFeatures />
 <ApiPricing pageData={data} />
-<ApiFaq />
+<ApiFaq extra={faqExtra} />
 <ApiCta />
