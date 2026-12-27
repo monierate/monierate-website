@@ -4,7 +4,7 @@ title: How to Budget in Naira for a Trip to the UK
 description: This guide uses a seven-day stay in London as a working example. It converts typical expenses into naira and compares mobile connectivity options. All prices are planning figures, not guaranteed quotes. Check current rates before booking or paying.
 createdAt: 2026-12-27T17:59:00
 updatedAt: 2026-12-27T17:59:00
-tag: ''
+tag: guide
 image: https://ik.imagekit.io/monierate/Blog/partner/pexels-foureyes-production-hassan.jpg
 published: true
 author: Partner
