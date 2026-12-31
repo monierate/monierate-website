@@ -2,7 +2,7 @@
 layout: blog
 title: 'Zambia Football Travel Costs: How to Calculate the True Exchange Rate'
 description: A kwacha-priced match ticket can cost more than its reference conversion. Use a worked Zambia example to reconcile card fees and travel expenses.
-createdAt: 2026-12-31T11:22:00
+createdAt: 2026-12-31T09:22:00
 updatedAt: 2026-12-31T11:22:00
 tag: guide
 image: https://ik.imagekit.io/monierate/Blog/partner/euro-unsplash.jpg
