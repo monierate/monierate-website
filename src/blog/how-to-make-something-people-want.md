@@ -5,7 +5,7 @@ description: In his famous essay "How to Make Wealth," Paul Graham states that
   one of the ways to make wealth is to make something that people want because
   wealth is what people want.
 createdAt: 2023-10-01T23:24:50.725Z
-updatedAt: 2023-10-01T23:24:50.791Z
+updatedAt: 2026-12-30T08:04:30.000Z
 tag: company
 image: https://monierate.com/uploads/make-something-great.jpg
 published: true
@@ -42,7 +42,9 @@ Making something people want alone won't guarantee financial success, as there a
 
 #### Afterthoughts
 
-Some builders don't want to build things that already exist, but something that already exists is a good sign that you are making something people want. Facebook wasn't the fifth social media platform, Binance wasn't the tenth cryptocurrency exchange, and Stripe wasn't the third internet payment processor. You want to build something that already exists in some form but with room for improvement. Avoid working on something that doesn't exist in any form.
+Some builders don't want to build things that already exist, but something that already exists is a good sign that you are making something people want. Facebook wasn't the first social media platform, Binance wasn't the first cryptocurrency exchange, and Stripe wasn't the first internet payment processor. You want to build something that already exists in some form but with room for improvement. Avoid working on something that doesn't exist in any form.
+
+The best thing ever created is Man, but even that existed in a form called God. God thought and said "Let us make man in our own image and likeness" (Gen 1:26), so there was already something to clone. There is nothing absolutely new. There was already music on radio, then a guy put music on the internet and called it Spotify. Yet, before Spotify there was Napster.
 
 If you make things people are already paying for, you know people will pay for it as long as it's better.
 
